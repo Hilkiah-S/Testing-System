@@ -61,7 +61,7 @@ session_start();
     </style>
 </head>
 <body>                                              
-    <a href='adminpage.php'><input type='button' value='USERMENU'></a>
+    
     <div class="container">
         <div class="row">
             <div class="col-12">
